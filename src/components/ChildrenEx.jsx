@@ -1,6 +1,6 @@
 import React from 'react'
 
-const ChildernEx = (props) => {
+const ChildrenEx = (props) => {
     const {info , children}=props
   return (
     <div>
@@ -10,4 +10,4 @@ const ChildernEx = (props) => {
   )
 }
 
-export default ChildernEx
+export default ChildrenEx

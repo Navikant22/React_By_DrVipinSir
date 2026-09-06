@@ -1,16 +1,16 @@
 import React from 'react'
-import ChildernEx from './ChildernEx'
+import ChildrenEx from './ChildrenEx'
 
-const ChildernTag = () => {
+const ChildrenTag = () => {
   return (
     <div className='container'>
-        <ChildernEx info={"Children component"}>
+        <ChildrenEx info={"Children component"}>
             <h4>This is information inside Compoment as a Tag </h4>
             <h5>This is h5 Tag</h5>
-        </ChildernEx>
+        </ChildrenEx>
 
     </div>
   )
 }
 
-export default ChildernTag
+export default ChildrenTag

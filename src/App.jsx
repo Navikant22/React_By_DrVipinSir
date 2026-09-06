@@ -1,10 +1,10 @@
 import React from 'react'
-import ChildernTag from './components/ChildernTag'
+import ChildrenTag from './components/ChildrenTag'
 
 const App = () => {
   return (
     <div>
-      <ChildernTag/>
+      <ChildrenTag/>
     </div>
   )
 }
