@@ -1,12 +1,10 @@
 import React from 'react'
+import ChildernTag from './components/ChildernTag'
 
 const App = () => {
   return (
     <div>
-      <h1>Hello React</h1>
-      <h2>My First React program</h2>
-      <p>I am learing react with Dr. Vipin Sir </p>
-
+      <ChildernTag/>
     </div>
   )
 }
