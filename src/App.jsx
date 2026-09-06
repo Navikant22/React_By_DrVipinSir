@@ -1,23 +1,12 @@
 import React from 'react'
-import React from './components/body'
-import React from './components/footer'
-import React from './components/header'
-
-
 
 const App = () => {
   return (
-    <div className='container'>
-      <Header/>
-      <Router>
-        <Route path="/" element={<Body/>}/>
-        {/* <Route path="/r" element={<Counter/>}/> */}
-        <Route path="/header" element={<Header/>}/>
-        <Route path="/footer" element={<Footer/>}/>
+    <div>
+      <h1>Hello React</h1>
+      <h2>My First React program</h2>
+      <p>I am learing react with Dr. Vipin Sir </p>
 
-      </Router>
-     
-      <footer/>
     </div>
   )
 }
