@@ -1,10 +1,16 @@
 import React from 'react'
-import ChildrenTag from './components/ChildrenTag'
 
 const App = () => {
+  let msg="Welcome to React"
+
+  const showMGS=(msg)=>{
+    alert(msg)
+    
+  }
   return (
     <div>
-      <ChildrenTag/>
+      <h1>React App 19</h1>
+      <button onClick={()=>showMGS(msg)} className='border-2 border-red'>ShowMSG</button>
     </div>
   )
 }
